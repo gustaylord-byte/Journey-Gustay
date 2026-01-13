@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kahfi — Personal Blog</title>
+  <meta name="description" content="Blog personal untuk menulis cerita harian, galau, dan hal-hal kecil tentang hidup." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #0e0e0e;
+      color: #eaeaea;
+      line-height: 1.7;
+    }
+    header {
+      padding: 96px 24px 56px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3.2rem;
+      font-weight: 600;
+      letter-spacing: -1px;
+    }
+    header p {
+      margin-top: 14px;
+      color: #a0a0a0;
+      max-width: 600px;
+      margin-inline: auto;
+      font-size: 1rem;
+    }
+    main {
+      max-width: 720px;
+      margin: auto;
+      padding: 24px;
+    }
+    .post {
+      background: #151515;
+      border-radius: 22px;
+      padding: 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+    }
+    .post h2 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+    .date {
+      font-size: 0.85rem;
+      color: #8b8b8b;
+      margin-bottom: 18px;
+    }
+    .post p {
+      color: #d6d6d6;
+      white-space: pre-line;
+    }
+    footer {
+      text-align: center;
+      padding: 56px 24px 72px;
+      color: #6f6f6f;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kahfi</h1>
+    <p>Blog pribadi. Tempat aku nulis saat dunia lagi berat dan aku cuma ingin jujur.</p>
+  </header>
+
+  <main>
+    <article class="post">
+      <h2>Malam yang Berat</h2>
+      <div class="date">13 Januari 2026</div>
+      <p>
+        Malam ini aku capek, bukan karena kerjaan,
+        tapi karena harus pura-pura kuat seharian.
+
+        Kalau boleh jujur,
+        aku cuma pengen dipeluk tanpa ditanya apa-apa.
+      </p>
+    </article>
+
+    <article class="post">
+      <h2>Catatan yang Tidak Aku Kirim</h2>
+      <div class="date">12 Januari 2026</div>
+      <p>
+        Ada banyak kata yang aku simpan,
+        bukan karena nggak berani,
+        tapi karena aku tahu
+        nggak semua orang siap mendengarnya.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    Ditulis pelan-pelan oleh Kahfi — © 2026
+  </footer>
+</body>
+</html>
